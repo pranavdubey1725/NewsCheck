@@ -151,7 +151,3 @@ uv run python eval/agent_eval.py       # live: search agent vs single search, sp
 - The streamed summary is free text and can overstate agreement. The report below it is the source of truth.
 - Live search results drift between runs, and thresholds are calibrated on small evals.
 - The live demo runs on a free instance. It sleeps when idle, and a check can take several minutes.
-
-## How it was built
-
-v1 was built quickly with an AI agent. v2, this repository, was rebuilt from scratch one decision at a time, with one pull request per feature. The `experiments/` folder is the trail: each script tested a single idea (structured outputs, copy detection, chunking, embeddings, per-source retrieval, streaming, the search agent) before it became part of `src/newscheck/`.
